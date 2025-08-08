@@ -1,0 +1,15 @@
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\bin\Debug\net5.0\Task 4 Csharp.exe
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\bin\Debug\net5.0\Task 4 Csharp.deps.json
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\bin\Debug\net5.0\Task 4 Csharp.runtimeconfig.json
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\bin\Debug\net5.0\Task 4 Csharp.runtimeconfig.dev.json
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\bin\Debug\net5.0\Task 4 Csharp.dll
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\bin\Debug\net5.0\Task 4 Csharp.pdb
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\obj\Debug\net5.0\Task 4 Csharp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\obj\Debug\net5.0\Task 4 Csharp.AssemblyInfoInputs.cache
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\obj\Debug\net5.0\Task 4 Csharp.AssemblyInfo.cs
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\obj\Debug\net5.0\Task 4 Csharp.csproj.CoreCompileInputs.cache
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\obj\Debug\net5.0\Task 4 Csharp.dll
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\obj\Debug\net5.0\refint\Task 4 Csharp.dll
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\obj\Debug\net5.0\Task 4 Csharp.pdb
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\obj\Debug\net5.0\Task 4 Csharp.genruntimeconfig.cache
+C:\Users\mohamed\Desktop\Task 4 Csharp solution\Task 4 Csharp\obj\Debug\net5.0\ref\Task 4 Csharp.dll
